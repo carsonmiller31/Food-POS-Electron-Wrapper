@@ -1,6 +1,6 @@
 {
   "name": "pos-kiosk",
-  "version": "1.0.19",
+  "version": "1.0.20",
   "description": "POS Kiosk Electron wrapper for Royal Theater",
   "main": "main.js",
   "homepage": "https://github.com/moviemill/pos-kiosk",
@@ -109,9 +109,9 @@
       "backgroundColor": "#000000"
     },
     "nsis": {
-      "oneClick": false,
+      "oneClick": true,
       "perMachine": false,
-      "allowToChangeInstallationDirectory": true,
+      "runAfterFinish": true,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
       "shortcutName": "Royal Theater POS Kiosk"
